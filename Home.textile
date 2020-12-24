@@ -1,6 +1,0 @@
-Build Windows Service to listen to the file system changes using .Net Core 3.0
-
-The Setup 
-*Important Note : The first thing you need to know is that you need .NET Core 3.0 installed. 
-
-
