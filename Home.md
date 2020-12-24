@@ -16,13 +16,12 @@ The following message should appear `[SC] CreateService SUCCESS`
 `sc query WorkerService`  
 It should give the following information :   
 `SERVICE_NAME: WorkerService`  
-Go check your Windows Services and your service must be listed there .
 `TYPE               : 10  WIN32_OWN_PROCESS`          
 `STATE              : 1  STOPPED`     
   `WIN32_EXIT_CODE    : 1077  (0x435)`      
   `SERVICE_EXIT_CODE  : 0  (0x0)`       
  `CHECKPOINT         : 0x0`        
  `WAIT_HINT          : 0x0`
-
-
+    
+Go check your Windows Services and your service must be listed there .
 
